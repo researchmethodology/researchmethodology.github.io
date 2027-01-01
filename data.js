@@ -323,7 +323,8 @@ const BOOKS=[
 // Συνεντεύξεις: έτος, τίτλος el, en, μέσο el, en, σύνδεσμος
 const MEDIA=[
 ["2026","Γιατί είναι τόσο εθιστικό το TikTok;","Why is TikTok so addictive?","Εκπομπή «Live Now», ΕΡΤnews, 20 Δεκεμβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","Live Now, ERTnews, 20 December 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=3li96l0kfaY"],
-["2026","TikTok και παιδιά: έρευνα του ΕΚΠΑ και γιατί ο «κόφτης» στα 15 έτη δεν είναι λύση","TikTok and children: an NKUA study, and why a ban under 15 is not the solution","Health Talks, Iatropedia, 10 Νοεμβρίου 2026. Συνέντευξη στη Γιάννα Σουλάκη, βίντεο στο YouTube.","Health Talks, Iatropedia, 10 November 2026. Interview with Gianna Soulaki in Greek, video on YouTube.","https://www.youtube.com/watch?v=ts3xdIEiJMU&t=213s"]
+["2026","Τι δείχνει έρευνα του ΕΚΠΑ για τον εθισμό των νέων στο TikTok","What an NKUA study shows about young people’s addiction to TikTok","ACTION 24, 12 Νοεμβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","ACTION 24, 12 November 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=9EZVWMu2D-4"],
+["2026","TikTok και παιδιά: έρευνα του ΕΚΠΑ και γιατί ο «κόφτης» στα 15 έτη δεν είναι λύση","TikTok and children: an NKUA study, and why a ban under 15 is not the solution","Health Talks, Iatropedia, 10 Νοεμβρίου 2026. Συνέντευξη στη Γιάννα Σουλάκη, βίντεο στο YouTube.","Health Talks, Iatropedia, 10 November 2026. Interview with Gianna Soulaki in Greek, video on YouTube.","https://www.youtube.com/watch?v=ts3xdIEiJMU"]
 ];
 // Hub ΕΚΠΑ: έτος, τίτλος, σύνδεσμος
 const HUB=[
