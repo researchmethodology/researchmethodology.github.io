@@ -458,15 +458,15 @@ const PAPERS=[
 ["2003", "Determinants of undergraduate performance", "Tsaras K, Galanis P, Zachos I, Sparos L", "Archives of Hellenic Medicine", "https://www.mednet.gr/archives/2003-3/pdf/269.pdf"]
 ];
 const UOA=["Εργαστήριο Κλινικής Επιδημιολογίας, ΕΚΠΑ","Clinical Epidemiology Laboratory, NKUA"];
-// Συνεργάτες: όνομα, τίτλος el, en, μονάδα, όνομα αρχείου βιογραφικού στο cv/, Google Scholar
+// Συνεργάτες: όνομα el, en, τίτλος el, en, μονάδα, όνομα αρχείου βιογραφικού στο cv/, Google Scholar
 const PEOPLE=[
-["Aglaia Katsiroumpa",["MSc, PhD","MSc, PhD"],UOA,"katsiroumpa","https://scholar.google.com/citations?user=sfpJyXwAAAAJ"],
-["Panagiota Peleka",["MSc, PhD","MSc, PhD"],UOA,"","https://scholar.google.com/citations?user=11iLstcAAAAJ"],
-["Angeliki Triantafillaki",["MSc, PhD (c)","MSc, PhD (c)"],UOA,"","https://scholar.google.com/citations?user=Je5l5dwAAAAJ"],
-["Maria Tsiachri",["MSc, PhD (c)","MSc, PhD (c)"],UOA,"","https://scholar.google.com/citations?user=mBQsHvgAAAAJ"],
-["Ioannis Moisoglou",["Επίκουρος Καθηγητής","Assistant Professor"],["Τμήμα Νοσηλευτικής, Πανεπιστήμιο Θεσσαλίας","Faculty of Nursing, University of Thessaly"],"","https://scholar.google.com/citations?user=3urFk4QAAAAJ"],
-["Olympia Konstantakopoulou",["Εργαστηριακό Διδακτικό Προσωπικό (ΕΔΙΠ)","Teaching staff (EDIP)"],UOA,"","https://scholar.google.com/citations?user=fy18ZiQAAAAJ"],
-["Parisis Gallos",["Επίκουρος Καθηγητής","Assistant Professor"],["Τμήμα Νοσηλευτικής, Πανεπιστήμιο Δυτικής Αττικής","Faculty of Nursing, University of West Attica"],"","https://scholar.google.com/citations?user=w0vnrJAAAAAJ"]
+[["Αγλαία Κατσιρούμπα","Aglaia Katsiroumpa"],["MSc, PhD","MSc, PhD"],UOA,"katsiroumpa","https://scholar.google.com/citations?user=sfpJyXwAAAAJ"],
+[["Παναγιώτα Πελέκα","Panagiota Peleka"],["MSc, PhD","MSc, PhD"],UOA,"","https://scholar.google.com/citations?user=11iLstcAAAAJ"],
+[["Αγγελική Τριανταφυλλάκη","Angeliki Triantafillaki"],["MSc, PhD (c)","MSc, PhD (c)"],UOA,"","https://scholar.google.com/citations?user=Je5l5dwAAAAJ"],
+[["Μαρία Τσιάχρη","Maria Tsiachri"],["MSc, PhD (c)","MSc, PhD (c)"],UOA,"","https://scholar.google.com/citations?user=mBQsHvgAAAAJ"],
+[["Ιωάννης Μωύσογλου","Ioannis Moisoglou"],["Επίκουρος Καθηγητής","Assistant Professor"],["Τμήμα Νοσηλευτικής, Πανεπιστήμιο Θεσσαλίας","Faculty of Nursing, University of Thessaly"],"","https://scholar.google.com/citations?user=3urFk4QAAAAJ"],
+[["Ολυμπία Κωνσταντακοπούλου","Olympia Konstantakopoulou"],["Εργαστηριακό Διδακτικό Προσωπικό (ΕΔΙΠ)","Teaching staff (EDIP)"],UOA,"","https://scholar.google.com/citations?user=fy18ZiQAAAAJ"],
+[["Παρίσης Γάλλος","Parisis Gallos"],["Επίκουρος Καθηγητής","Assistant Professor"],["Τμήμα Νοσηλευτικής, Πανεπιστήμιο Δυτικής Αττικής","Faculty of Nursing, University of West Attica"],"","https://scholar.google.com/citations?user=w0vnrJAAAAAJ"]
 ];
 // Βιβλία: έτος, τίτλος el, en, συγγραφείς el, en, εκδότης el, en, σύνδεσμος
 const BOOKS=[
@@ -501,9 +501,9 @@ const MEDIA=[
 ["2025-09-21","Gaslighting στον χώρο εργασίας: 6 στους 10 εργαζόμενους υφίστανται ψυχολογική χειραγώγηση","Gaslighting in the workplace: 6 in 10 employees experience psychological manipulation","Εκπομπή «Καλημέρα είπαμε;», ΕΡΤ","Kalimera eipame?, ERT","https://www.youtube.com/watch?v=11reX8_mnk0"],
 ["2025-07-07","Νέα έρευνα: 47,2% των επαγγελματιών υγείας σκέφτονται να εγκαταλείψουν τη δουλειά τους","New study: 47.2% of healthcare professionals are thinking of leaving their job","Ναυτεμπορική TV","Naftemporiki TV","https://www.youtube.com/watch?v=qaXTFmkprHw"],
 ["2025-06-09","Η επαγγελματική παραίτηση εργαζομένων στην υγεία και την παιδεία","Quiet quitting among employees in health and education","Livemedia","Livemedia","https://www.youtube.com/watch?v=JYaWFpxHhDE"],
-["2025-04-10","Εθισμό και ψυχικές διαταραχές μπορεί να προκαλέσει το TikTok","TikTok can cause addiction and mental disorders","ΔΙΟΝ TV, με την Αγλαΐα Κατσιρούμπα","DION TV, with Aglaia Katsiroumpa","https://www.youtube.com/watch?v=timFDKNzcXY"],
+["2025-04-10","Εθισμό και ψυχικές διαταραχές μπορεί να προκαλέσει το TikTok","TikTok can cause addiction and mental disorders","ΔΙΟΝ TV, με την Αγλαία Κατσιρούμπα","DION TV, with Aglaia Katsiroumpa","https://www.youtube.com/watch?v=timFDKNzcXY"],
 ["2025-03-16","Η κλίμακα μέτρησης εθισμού στο TikTok","The scale that measures TikTok addiction","Livemedia","Livemedia","https://www.youtube.com/watch?v=9uOzwsbFNYk"],
-["2025-03-14","Η πρώτη έρευνα στον κόσμο για τον εθισμό στο TikTok","The first study in the world on TikTok addiction","ΔΙΟΝ TV, με την Αγλαΐα Κατσιρούμπα","DION TV, with Aglaia Katsiroumpa","https://www.youtube.com/watch?v=UTpCZrUpegQ"]
+["2025-03-14","Η πρώτη έρευνα στον κόσμο για τον εθισμό στο TikTok","The first study in the world on TikTok addiction","ΔΙΟΝ TV, με την Αγλαία Κατσιρούμπα","DION TV, with Aglaia Katsiroumpa","https://www.youtube.com/watch?v=UTpCZrUpegQ"]
 ];
 const RADIO=[
 ["2026-12-26","Η προβληματική χρήση και ο εθισμός στο TikTok","Problematic use of and addiction to TikTok","Εκπομπή «Ραντάρ» με τον Μάκη Πολλάτο, ΕΡΤnews Radio","Radar with Makis Pollatos, ERTnews Radio","https://www.ertecho.gr/radio/ertnewsradio/show/rantar/ondemand/1477156/rantar-me-ton-maki-pollato-26-12-2026/","Ολόκληρη η εκπομπή.","Full programme."],
