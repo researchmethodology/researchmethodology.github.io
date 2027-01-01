@@ -42,6 +42,7 @@ ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:.6em}
 .bio h2{font-size:22px;margin:1em 0 .3em}.bio p{font-size:16px}.hero p{max-width:60ch}
 .lk{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}.lk li{margin:0}.lk a{display:inline-flex;align-items:center;min-height:36px}.lk.col{flex-direction:column}
 .intro{padding:0;margin-bottom:28px}.intro p{color:inherit;font-size:16px}.intro .sheet{box-shadow:10px 12px 0 var(--wine)}.tools.one{grid-template-columns:minmax(0,1fr)}#more{margin-top:16px}#more[hidden]{display:none}
+.gr{font-size:20px;margin:1.2em 0 .5em}
 </style></head><body>
 <div class="wine"><header><b><span lang="el">Εργαστήριο Κλινικής Επιδημιολογίας<small>Τμήμα Νοσηλευτικής, ΕΚΠΑ</small></span><span lang="en">Clinical Epidemiology Laboratory<small>Faculty of Nursing, NKUA</small></span></b>
 <nav><a href="#people"><span lang="el">Άνθρωποι</span><span lang="en">People</span></a><a href="#scales"><span lang="el">Κλίμακες</span><span lang="en">Scales</span></a><a href="#publications"><span lang="el">Δημοσιεύσεις</span><span lang="en">Publications</span></a><a href="#books"><span lang="el">Βιβλία</span><span lang="en">Books</span></a><a href="#media"><span lang="el">Στα ΜΜΕ</span><span lang="en">In the Media</span></a><a href="#hub"><span lang="el">Hub ΕΚΠΑ</span><span lang="en">NKUA Hub</span></a><a href="#contact"><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></a></nav>
@@ -72,7 +73,7 @@ ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:.6em}
 
 <section class="band rose" id="books"><div class="in"><h2><span lang="el">Βιβλία</span><span lang="en">Books</span></h2><ul class="pap" id="bks"></ul></div></section>
 
-<section class="band" id="media"><div class="in"><h2><span lang="el">Στα ΜΜΕ</span><span lang="en">In the Media</span></h2><p><span lang="el">Συνεντεύξεις σε τηλεόραση, ραδιόφωνο και διαδίκτυο.</span><span lang="en">Interviews on television, radio and online.</span></p><ul class="pap" id="med"></ul></div></section>
+<section class="band" id="media"><div class="in"><h2><span lang="el">Στα ΜΜΕ</span><span lang="en">In the Media</span></h2><p><span lang="el">Συνεντεύξεις σε τηλεόραση, ραδιόφωνο και διαδίκτυο.</span><span lang="en">Interviews on television, radio and online.</span></p><h3 class="gr"><span lang="el">Τηλεόραση και βίντεο</span><span lang="en">Television and video</span></h3><ul class="pap" id="med"></ul><h3 class="gr"><span lang="el">Ραδιόφωνο</span><span lang="en">Radio</span></h3><ul class="pap" id="rad"></ul></div></section>
 
 <section class="band rose" id="hub"><div class="in"><h2><span lang="el">Hub ΕΚΠΑ</span><span lang="en">NKUA Hub</span></h2><p><span lang="el">Κείμενα στο Hub του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών.</span><span lang="en">Texts on the Hub of the National and Kapodistrian University of Athens, in Greek.</span></p><ul class="pap" id="hbs"></ul></div></section>
 
@@ -105,7 +106,7 @@ $("pcnt").innerHTML=!r.length?b("Κανένα άρθρο δεν ταιριάζε
 $("more").hidden=s.length==r.length;$("more").innerHTML=b(`Εμφάνιση και των ${r.length} άρθρων`,`Show all ${r.length} articles`)};
 $("pq").addEventListener("input",pubs);$("more").onclick=()=>{all=true;pubs();$("pap").children[10].querySelector("a").focus()};pubs();
 $("bks").innerHTML=BOOKS.map(k=>row(k[0],b(k[1],k[2]),k[7],b(k[3]+". "+k[5]+".",k[4]+". "+k[6]+"."))).join("");
-$("med").innerHTML=MEDIA.map(m=>row(m[0],b(m[1],m[2]),m[5],b(m[3],m[4]))).join("");
+[["med",MEDIA],["rad",RADIO]].forEach(([i,l])=>$(i).innerHTML=l.map(m=>row(m[0],b(m[1],m[2]),m[5],b(m[3],m[4]))).join(""));
 $("hbs").innerHTML=HUB.map(h=>row(h[0],esc(h[1]),h[2],"hub.uoa.gr")).join("");
 $("ppl").innerHTML=PEOPLE.map(p=>`<li>${esc(p[0])}<small>${b(...p[1])}</small>${p[2]?`<small><a href="cv/${p[2]}-cv-el.pdf">${b("Βιογραφικό στα ελληνικά (PDF)","CV in Greek (PDF)")}</a><br><a href="cv/${p[2]}-cv-en.pdf">${b("Βιογραφικό στα αγγλικά (PDF)","CV in English (PDF)")}</a></small>`:""}</li>`).join("");
 // Εικόνα: φύλλο απαντήσεων τύπου Likert

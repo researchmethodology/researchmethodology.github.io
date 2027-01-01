@@ -326,6 +326,10 @@ const MEDIA=[
 ["2026","Τι δείχνει έρευνα του ΕΚΠΑ για τον εθισμό των νέων στο TikTok","What an NKUA study shows about young people’s addiction to TikTok","ACTION 24, 12 Νοεμβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","ACTION 24, 12 November 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=9EZVWMu2D-4"],
 ["2026","TikTok και παιδιά: έρευνα του ΕΚΠΑ και γιατί ο «κόφτης» στα 15 έτη δεν είναι λύση","TikTok and children: an NKUA study, and why a ban under 15 is not the solution","Health Talks, Iatropedia, 10 Νοεμβρίου 2026. Συνέντευξη στη Γιάννα Σουλάκη, βίντεο στο YouTube.","Health Talks, Iatropedia, 10 November 2026. Interview with Gianna Soulaki in Greek, video on YouTube.","https://www.youtube.com/watch?v=ts3xdIEiJMU"]
 ];
+// Ραδιόφωνο: ίδια μορφή με το MEDIA
+const RADIO=[
+["2026","Η προβληματική χρήση και ο εθισμός στο TikTok","Problematic use of and addiction to TikTok","Εκπομπή «Ραντάρ» με τον Μάκη Πολλάτο, ΕΡΤnews Radio, 26 Δεκεμβρίου 2026. Ολόκληρη η εκπομπή στο ERTεcho.","Radar with Makis Pollatos, ERTnews Radio, 26 December 2026. Full programme in Greek on ERTecho.","https://www.ertecho.gr/radio/ertnewsradio/show/rantar/ondemand/1477156/rantar-me-ton-maki-pollato-26-12-2026/"]
+];
 // Hub ΕΚΠΑ: έτος, τίτλος, σύνδεσμος
 const HUB=[
 ["","Ηχηρή προειδοποίηση από τη «σιωπηρή παραίτηση»","https://hub.uoa.gr/ichiri-proeidopoiisi-apo-ti-siopiri-paraitisi/"]
