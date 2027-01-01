@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="el" data-l="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Εργαστήριο Κλινικής Επιδημιολογίας</title>
+<meta name="claude:search" content="Ακαδημαϊκό site εργαστηρίου με βιβλιοθήκη κλιμάκων και ερωτηματολογίων. Ο επισκέπτης αναζητά κλίμακες, βλέπει ψυχομετρικά στοιχεία, αντιγράφει τη βιβλιογραφική αναφορά και ανοίγει το άρθρο. Περιλαμβάνει δημοσιεύσεις, συνεργάτες και επικοινωνία, στα ελληνικά και στα αγγλικά.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=GFS+Didot&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0e13);--ink:light-dark(#241a1d,#f4e9ea);--mut:light-dark(#6a575c,#c4aeb3);--wine:light-dark(#6f1230,#5a0f27);--link:light-dark(#8c1a3f,#ff9db4);--rose:light-dark(#f8e4e3,#2c161d);--line:light-dark(#e2c9ca,#4d2c36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Commissioner,"Segoe UI",sans-serif;overflow-x:clip}
+[data-l=el] [lang=en],[data-l=en] [lang=el]{display:none}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{font-family:"GFS Didot",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:17px;line-height:1.35;margin:0;font-weight:600}
+p{max-width:66ch;margin:0 0 1em}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid #e8788f;outline-offset:2px}
+.wine{background:var(--wine);color:#fff}.wine a{color:#fff}
+header{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:14px max(5vw,16px)}
+header b{margin-right:auto;font-weight:600;line-height:1.3}header small{display:block;font-weight:400;font-size:13px;color:#f0cfd5}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center;font-size:15px}nav a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:4px}
+button{cursor:pointer;background:none;border:1px solid currentColor;padding:0 14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(24px,3vw,48px)}
+.hero p{font-size:18px;color:#fbe9ec}.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;border:1px solid #fff;text-decoration:none}.cta a:first-child{background:#fff;color:#6f1230;font-weight:600}
+.sheet{background:#fff8f7;color:#3a1d26;border-radius:3px;padding:22px clamp(14px,2vw,28px);transform:rotate(1.4deg);box-shadow:14px 16px 0 #4a0a1f}
+.sheet svg{display:block;width:100%;height:auto}
+.tools{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:12px;margin:24px 0 10px}
+label{font-size:14px;color:var(--mut);display:block}input,select{width:100%;margin-top:4px;padding:0 12px;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--mut)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:110px minmax(0,1fr) 190px;gap:4px 20px;padding:16px 0;cursor:pointer;list-style:none;align-items:baseline}
+summary::-webkit-details-marker{display:none}summary:hover h3{text-decoration:underline;text-underline-offset:4px}
+.ac{font-weight:600;color:var(--link);font-size:15px;overflow-wrap:anywhere}.d{color:var(--mut);font-size:15px}.ty{font-size:14px;color:var(--mut);text-align:right}
+.body{padding:4px 0 24px 130px}.nums{display:flex;flex-wrap:wrap;gap:8px 34px;margin:0 0 16px}.nums div{display:flex;flex-direction:column-reverse}.nums dt{font-size:14px;color:var(--mut)}.nums dd{margin:0;font:26px/1.2 "GFS Didot",Georgia,serif}
+.ref{font-size:15px}.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.act a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:var(--wine);color:#fff;text-decoration:none}.act a.pl{display:inline;padding:0;background:none;color:var(--link);text-decoration:underline}.act>span{font-size:14px;color:var(--mut)}
+.rose{background:var(--rose)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:.6em}
+.pap{list-style:none;padding:0}.pap li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 20px;padding:14px 0;margin:0;border-top:1px solid var(--line)}.pap small,.ppl small{display:block;color:var(--mut);font-size:14px}
+.ppl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 32px}.ppl li{border-top:1px solid var(--line);padding:14px 0;margin:0;font-weight:600}.ppl small{font-weight:400}
+@media(max-width:800px){.hero,.two{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr)}.ty{text-align:left}.body{padding-left:0}.sheet{transform:none;box-shadow:8px 8px 0 #4a0a1f}}
+</style></head><body>
+<div class="wine"><header><b><span lang="el">Εργαστήριο Κλινικής Επιδημιολογίας<small>Τμήμα Νοσηλευτικής, ΕΚΠΑ</small></span><span lang="en">Clinical Epidemiology Laboratory<small>Faculty of Nursing, NKUA</small></span></b>
+<nav><a href="#scales"><span lang="el">Κλίμακες</span><span lang="en">Scales</span></a><a href="#publications"><span lang="el">Δημοσιεύσεις</span><span lang="en">Publications</span></a><a href="#people"><span lang="el">Άνθρωποι</span><span lang="en">People</span></a><a href="#contact"><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></a></nav>
+<button id="lng" type="button">English</button></header>
+<section class="band"><div class="in hero"><div>
+<h1><span lang="el">Κλίμακες και ερωτηματολόγια για την έρευνα στην υγεία</span><span lang="en">Scales and questionnaires for health research</span></h1>
+<p><span lang="el">Εργαλεία μέτρησης που δημιουργήθηκαν ή σταθμίστηκαν στα ελληνικά με τη συμμετοχή του εργαστηρίου, με τα ψυχομετρικά τους στοιχεία και τη δημοσίευση που πρέπει να αναφέρετε.</span><span lang="en">Instruments developed or validated in Greek with the laboratory’s participation, with their psychometric properties and the publication to cite.</span></p>
+<div class="cta"><a href="#scales"><span lang="el">Βρείτε μια κλίμακα</span><span lang="en">Find a scale</span></a><a href="#terms"><span lang="el">Όροι χρήσης</span><span lang="en">Terms of use</span></a></div></div>
+<div class="sheet" aria-hidden="true"><svg viewBox="0 0 460 330" id="pic"></svg></div></div></section></div>
+
+<section class="band" id="scales"><div class="in"><h2><span lang="el">Βιβλιοθήκη κλιμάκων</span><span lang="en">Scale library</span></h2>
+<p><span lang="el">Επιλέξτε μια κλίμακα για να δείτε τα στοιχεία της και τη βιβλιογραφική αναφορά.</span><span lang="en">Select a scale to see its properties and reference.</span></p>
+<div class="tools"><label><span lang="el">Αναζήτηση</span><span lang="en">Search</span><input id="q" type="search"></label><label><span lang="el">Είδος</span><span lang="en">Type</span><select id="k"></select></label><label><span lang="el">Θέμα</span><span lang="en">Topic</span><select id="t"></select></label></div>
+<p class="d" id="cnt" aria-live="polite"></p><div id="list"></div></div></section>
+
+<section class="band rose" id="terms"><div class="in two"><div><h2><span lang="el">Όροι χρήσης</span><span lang="en">Terms of use</span></h2><p><span lang="el">Προτεινόμενο κείμενο, προς έγκριση από τον διευθυντή του εργαστηρίου.</span><span lang="en">Proposed wording, pending approval by the laboratory director.</span></p></div>
+<ul><li><span lang="el">Οι κλίμακες που δημιούργησε το εργαστήριο διατίθενται ελεύθερα για μη εμπορική έρευνα και εκπαίδευση.</span><span lang="en">Scales developed by the laboratory are free to use for non-commercial research and education.</span></li><li><span lang="el">Σε κάθε χρήση αναφέρεται η πρωτότυπη δημοσίευση της κλίμακας.</span><span lang="en">Every use must cite the scale’s original publication.</span></li><li><span lang="el">Για τις κλίμακες που σταθμίστηκαν στα ελληνικά ισχύουν και οι όροι των αρχικών δημιουργών τους.</span><span lang="en">For scales validated in Greek, the terms of the original authors also apply.</span></li><li><span lang="el">Για μετάφραση ή τροποποίηση κλίμακας, επικοινωνήστε πρώτα με το εργαστήριο.</span><span lang="en">To translate or modify a scale, please contact the laboratory first.</span></li></ul></div></section>
+
+<section class="band" id="publications"><div class="in"><h2><span lang="el">Πρόσφατα άρθρα ανοιχτής πρόσβασης</span><span lang="en">Recent open-access articles</span></h2><ul class="pap" id="pap"></ul>
+<p class="d" style="margin-top:16px"><span lang="el">Βιβλιογραφικά στοιχεία από το PubMed.</span><span lang="en">Bibliographic data from PubMed.</span></p>
+<h2 style="margin-top:1.4em"><span lang="el">Στο Hub του ΕΚΠΑ</span><span lang="en">On the NKUA Hub</span></h2><p><a href="https://hub.uoa.gr/ichiri-proeidopoiisi-apo-ti-siopiri-paraitisi/">Ηχηρή προειδοποίηση από τη «σιωπηρή παραίτηση»</a></p></div></section>
+
+<section class="band rose" id="people"><div class="in"><h2><span lang="el">Άνθρωποι</span><span lang="en">People</span></h2>
+<div class="two" style="margin-bottom:36px"><div><h3 style="font-size:22px"><span lang="el">Πέτρος Γαλάνης</span><span lang="en">Petros Galanis</span></h3><p><span lang="el">Αναπληρωτής Καθηγητής Μεθοδολογίας Έρευνας και Τεκμηριωμένης Νοσηλευτικής, Διευθυντής του Εργαστηρίου Κλινικής Επιδημιολογίας.</span><span lang="en">Associate Professor of Research Methodology and Evidence Based Nursing, Director of the Clinical Epidemiology Laboratory.</span></p></div>
+<div><p><span lang="el">Σπούδασε στο Τμήμα Νοσηλευτικής του ΕΚΠΑ, όπου απέκτησε μεταπτυχιακό στη Δημόσια Υγεία και διδακτορικό. Ερευνητικά ενδιαφέροντα: μεθοδολογία έρευνας, τεκμηριωμένη νοσηλευτική, επιδημιολογία, βιοστατιστική.</span><span lang="en">He studied at the Faculty of Nursing of NKUA and received a Master’s in Public Health and a PhD from the same university. Research interests: research methodology, evidence based nursing, epidemiology, biostatistics.</span></p><p><a href="https://en.nurs.uoa.gr/fileadmin/depts/nurs.uoa.gr/www/uploads/CVs/CV_en/Petros_Galanis_en_CV.pdf"><span lang="el">Βιογραφικό σημείωμα (PDF, αγγλικά)</span><span lang="en">Curriculum vitae (PDF)</span></a></p></div></div>
+<h3><span lang="el">Συνεργάτες</span><span lang="en">Collaborators</span></h3><p class="d"><span lang="el">Ενδεικτική λίστα από πρόσφατες δημοσιεύσεις, προς επιβεβαίωση.</span><span lang="en">Indicative list from recent publications, to be confirmed.</span></p><ul class="ppl" id="ppl"></ul></div></section>
+
+<footer class="wine band" id="contact"><div class="in two"><div><h2><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></h2><p><span lang="el">Εργαστήριο Κλινικής Επιδημιολογίας<br>Παπαδιαμαντοπούλου 123, Γουδή, 11527 Αθήνα</span><span lang="en">Clinical Epidemiology Laboratory<br>123 Papadiamantopoulou Str, Goudi, 11527 Athens, Greece</span></p></div><p><span lang="el">Το email επικοινωνίας θα προστεθεί μόλις οριστεί.</span><span lang="en">A contact email will be added once chosen.</span></p></div></footer>
+<script src="data.js"></script>
+<script>{
+const $=i=>document.getElementById(i),R=document.documentElement,esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const b=(el,en)=>`<span lang="el">${esc(el)}</span><span lang="en">${esc(en)}</span>`,L=()=>R.dataset.l,pick=a=>a[L()=="el"?0:1];
+const KINDS={dev:["Δημιουργία κλίμακας","New scale"],val:["Στάθμιση στα ελληνικά","Validated in Greek"],tr:["Ελληνική έκδοση","Greek version"]};
+const num=s=>b(s,String(s).replace(/,/g,"."));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const fact=(el,en,v)=>v?`<div><dt>${b(el,en)}</dt><dd>${num(v)}</dd></div>`:"";
+const framed=self!==top;
+const card=s=>`<details id="${s.id}"><summary><span class="ac">${esc(s.s)}</span><span><h3>${esc(s.n)}</h3><span class="d">${b(s.el,s.en)}</span></span><span class="ty">${b(...KINDS[s.k])}</span></summary><div class="body">
+<dl class="nums">${fact("Ερωτήσεις","Items",s.i)}${fact("Παράγοντες","Factors",s.f)}${fact("Cronbach’s alpha","Cronbach’s alpha",s.a)}${fact("Βαθμολογία","Score range",s.sc)}${fact("Όριο","Cut-off",s.cut)}</dl>
+<p class="ref">${s.r?esc(s.r):b("Η βιβλιογραφική αναφορά θα προστεθεί.","Reference to be added.")}</p>${s.cutr?`<p class="ref">${b("Όριο βαθμολογίας: ","Cut-off score: ")}${esc(s.cutr)}</p>`:""}
+<div class="act">${framed||!s.pdf?"":Object.entries(s.pdf).map(([l,f])=>`<a href="pdf/${esc(f)}">${l=="el"?b("PDF στα ελληνικά","PDF in Greek"):b("PDF στα αγγλικά","PDF in English")}</a>`).join("")}${s.u?`<a href="${esc(s.u)}">${s.oa?b("Άρθρο, ανοιχτή πρόσβαση","Article, open access"):b("Σελίδα άρθρου","Article page")}</a>`:""}${s.r?`<button type="button" data-c="${s.id}">${b("Αντιγραφή αναφοράς","Copy reference")}</button>`:""}${framed?"":`<button type="button" data-h="${s.id}">${b("Αντιγραφή συνδέσμου","Copy link")}</button>`}${s.lic?`<span>${b("Το ερωτηματολόγιο δίνεται με άδεια των δημιουργών του. ","The questionnaire requires permission from its authors. ")}<a class="pl" href="${esc(s.lic)}">${b("Αίτημα άδειας","Request permission")}</a></span>`:!s.pdf?`<span>${b("Το PDF θα προστεθεί","PDF to be added")}</span>`:framed?`<span>${Object.keys(s.pdf).length>1?b("PDF έτοιμα: ελληνικά και αγγλικά","PDFs ready: Greek and English"):s.pdf.el?b("PDF έτοιμο: ελληνικά","PDF ready: Greek"):b("PDF έτοιμο: αγγλικά","PDF ready: English")}</span>`:""}</div></div></details>`;
+const opts=()=>{const k=$("k").value,t=$("t").value,o=(v,a)=>`<option value="${v}">${esc(pick(a))}</option>`;
+$("k").innerHTML=o("",["Όλες","All"])+Object.entries(KINDS).map(e=>o(...e)).join("");$("t").innerHTML=o("",["Όλα τα θέματα","All topics"])+Object.entries(TOPICS).map(e=>o(...e)).join("");$("k").value=k;$("t").value=t};
+const draw=()=>{const w=norm($("q").value).split(/\s+/).filter(Boolean);const r=SCALES.filter(s=>(!$("k").value||s.k==$("k").value)&&(!$("t").value||s.t==$("t").value)&&w.every(x=>norm([s.n,s.s,s.el,s.en,s.r,...TOPICS[s.t]].join(" ")).includes(x)));
+$("list").innerHTML=r.map(card).join("");$("cnt").textContent=r.length?(L()=="el"?(r.length==1?"1 κλίμακα":r.length+" κλίμακες"):(r.length==1?"1 scale":r.length+" scales")):pick(["Καμία κλίμακα δεν ταιριάζει. Δοκιμάστε άλλη λέξη ή άλλο θέμα.","No scale matches. Try another word or topic."])};
+const open=()=>{const id=location.hash.slice(1);if(SCALES.some(s=>s.id==id)){if(!$(id)){$("q").value=$("k").value=$("t").value="";draw()}$(id).open=true;$(id).scrollIntoView()}};
+const lang=l=>{R.dataset.l=R.lang=l;$("lng").textContent=l=="el"?"English":"Ελληνικά";document.title=pick(["Εργαστήριο Κλινικής Επιδημιολογίας","Clinical Epidemiology Laboratory"]);opts();draw();try{localStorage.lang=l}catch{}};
+$("lng").onclick=()=>lang(L()=="el"?"en":"el");["q","k","t"].forEach(i=>$(i).addEventListener("input",draw));
+$("list").addEventListener("click",async e=>{const x=e.target.closest("button");if(!x)return;const s=SCALES.find(s=>s.id==(x.dataset.c||x.dataset.h)),v=x.dataset.c?s.r:location.href.split("#")[0]+"#"+s.id,old=x.innerHTML;try{await navigator.clipboard.writeText(v);x.innerHTML=b("Αντιγράφηκε","Copied")}catch{x.innerHTML=b("Η αντιγραφή απέτυχε. Επιλέξτε το κείμενο.","Copy failed. Select the text instead.")}setTimeout(()=>x.innerHTML=old,2000)});
+$("pap").innerHTML=PAPERS.map(p=>`<li><span>${p[0]}</span><span><a href="https://doi.org/${p[4]}">${esc(p[1])}</a><small>${esc(p[2].replace(/\.$/,""))}. ${esc(p[3])}.</small></span></li>`).join("");
+$("ppl").innerHTML=PEOPLE.map(p=>`<li>${esc(p[0])}<small>${b(...p[1])}</small></li>`).join("");
+// Εικόνα: φύλλο απαντήσεων τύπου Likert
+const ans=[3,1,4,2,3,0,2];let g='<g font-family="Commissioner,sans-serif" font-size="15" fill="#8c1a3f" text-anchor="middle">'+[1,2,3,4,5].map((n,i)=>`<text x="${216+i*52}" y="18">${n}</text>`).join("")+"</g>";
+ans.forEach((a,r)=>{const y=50+r*43;g+=`<rect x="0" y="${y-21}" width="460" height="43" fill="${r%2?"#fff8f7":"#f9e0df"}"/><rect x="14" y="${y-9}" width="${[140,118,150,128,104,146,122][r]}" height="6" rx="3" fill="#c98d98"/><rect x="14" y="${y+4}" width="${[90,70,112,60,84,52,100][r]}" height="6" rx="3" fill="#e0b6bc"/>`;
+for(let i=0;i<5;i++){const x=216+i*52;g+=`<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="#8c1a3f" stroke-width="1.6"/>`;if(i==a)g+=`<circle cx="${x}" cy="${y}" r="10.5" fill="#3b3236"/><path d="M${x-7} ${y+4}L${x+4} ${y-7}M${x-4} ${y+7}L${x+7} ${y-4}" stroke="#6b5f64" stroke-width="1.6"/>`}});
+$("pic").innerHTML=g;
+let l="el";try{l=localStorage.lang||"el"}catch{}lang(l=="en"?"en":"el");open();addEventListener("hashchange",open);
+}</script></body></html>
