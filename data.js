@@ -324,11 +324,16 @@ const BOOKS=[
 const MEDIA=[
 ["2026","Γιατί είναι τόσο εθιστικό το TikTok;","Why is TikTok so addictive?","Εκπομπή «Live Now», ΕΡΤnews, 20 Δεκεμβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","Live Now, ERTnews, 20 December 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=3li96l0kfaY"],
 ["2026","Τι δείχνει έρευνα του ΕΚΠΑ για τον εθισμό των νέων στο TikTok","What an NKUA study shows about young people’s addiction to TikTok","ACTION 24, 12 Νοεμβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","ACTION 24, 12 November 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=9EZVWMu2D-4"],
-["2026","TikTok και παιδιά: έρευνα του ΕΚΠΑ και γιατί ο «κόφτης» στα 15 έτη δεν είναι λύση","TikTok and children: an NKUA study, and why a ban under 15 is not the solution","Health Talks, Iatropedia, 10 Νοεμβρίου 2026. Συνέντευξη στη Γιάννα Σουλάκη, βίντεο στο YouTube.","Health Talks, Iatropedia, 10 November 2026. Interview with Gianna Soulaki in Greek, video on YouTube.","https://www.youtube.com/watch?v=ts3xdIEiJMU"]
+["2026","TikTok και παιδιά: έρευνα του ΕΚΠΑ και γιατί ο «κόφτης» στα 15 έτη δεν είναι λύση","TikTok and children: an NKUA study, and why a ban under 15 is not the solution","Health Talks, Iatropedia, 10 Νοεμβρίου 2026. Συνέντευξη στη Γιάννα Σουλάκη, βίντεο στο YouTube.","Health Talks, Iatropedia, 10 November 2026. Interview with Gianna Soulaki in Greek, video on YouTube.","https://www.youtube.com/watch?v=ts3xdIEiJMU"],
+["2026","Εθισμένος στο TikTok 1 στους 2 Έλληνες κάτω των 30 ετών","One in two Greeks under 30 is addicted to TikTok","Εκπομπή «Αταίριαστοι», ΣΚΑΪ, 23 Οκτωβρίου 2026. Τηλεοπτική συνέντευξη, βίντεο στο YouTube.","Atairiastoi, SKAI TV, 23 October 2026. Television interview in Greek, video on YouTube.","https://www.youtube.com/watch?v=mPx93sTzbng"]
 ];
 // Ραδιόφωνο: ίδια μορφή με το MEDIA
 const RADIO=[
 ["2026","Η προβληματική χρήση και ο εθισμός στο TikTok","Problematic use of and addiction to TikTok","Εκπομπή «Ραντάρ» με τον Μάκη Πολλάτο, ΕΡΤnews Radio, 26 Δεκεμβρίου 2026. Ολόκληρη η εκπομπή στο ERTεcho.","Radar with Makis Pollatos, ERTnews Radio, 26 December 2026. Full programme in Greek on ERTecho.","https://www.ertecho.gr/radio/ertnewsradio/show/rantar/ondemand/1477156/rantar-me-ton-maki-pollato-26-12-2026/"]
+];
+// Τύπος και ιστοσελίδες: ίδια μορφή
+const PRESS=[
+["2026","Εθισμένοι στο TikTok ένας στους δύο νέους – Παλεύουν με κατάθλιψη και στέρηση ύπνου","One in two young people addicted to TikTok, struggling with depression and sleep deprivation","Ελεύθερος Τύπος, 8 Νοεμβρίου 2026. Ρεπορτάζ της Γιάννας Σουλάκη.","Eleftheros Typos, 8 November 2026. Report by Gianna Soulaki, in Greek.","https://www.eleftherostypos.gr/ygeia-epistimi/ethismenoi-sto-tiktok-enas-stous-dyo-neous-palevoun-me-katathlipsi-kai-sterisi-ypnou"]
 ];
 // Hub ΕΚΠΑ: έτος, τίτλος, σύνδεσμος
 const HUB=[
